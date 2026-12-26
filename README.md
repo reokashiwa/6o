@@ -23,13 +23,13 @@ python3 -m venv .venv
 文部科学省のリンク集および学校コードを取得し、観測対象となる大学の情報を更新します。更新内容を事前に確認するには --dry-run オプションを指定します。
 
 ```sh
-.venv/bin/python jpnu_scraper.py --all --dry-run
+.venv/bin/python jpu_scraper.py --all --dry-run
 ```
 
 更新内容に問題がなければ、以下を実行します。
 
 ```sh
-.venv/bin/python jpnu_scraper.py --all
+.venv/bin/python jpu_scraper.py --all
 ```
 
 ## DNS観測の実行
@@ -71,7 +71,7 @@ python3 -m venv .venv
 ネット接続がない場合、取得済CSVを指定してコード表の取得だけを省略できます（リンク集取得にはネット接続が必要）。
 
 ```sh
-python3 jpnu_scraper.py --all --school-codes data/school_codes/2026-05-01_final.csv \
+python3 jpu_scraper.py --all --school-codes data/school_codes/2026-05-01_final.csv \
   --school-codes-origin https://www.mext.go.jp/content/20261225-mxt_chousa01-000011635_6.csv
 ```
 
@@ -79,8 +79,8 @@ python3 jpnu_scraper.py --all --school-codes data/school_codes/2026-05-01_final.
 従来どおりの追記は明示的に `--append` を指定する。
 
 ```sh
-python3 jpnu_scraper.py -s https://www.mext.go.jp/b_menu/link/daigaku1.htm -o national_university.json
-python3 jpnu_scraper.py -s URL -o private_university.json --append
+python3 jpu_scraper.py -s https://www.mext.go.jp/b_menu/link/daigaku1.htm -o national_university.json
+python3 jpu_scraper.py -s URL -o private_university.json --append
 ```
 
 ## v2からv3への移行
@@ -89,8 +89,8 @@ python3 jpnu_scraper.py -s URL -o private_university.json --append
 独自に設定を追加しているときはoverrideを単純に上書きせず内容を比較してマージする。
 
 ```sh
-python3 jpnu_scraper.py --reconcile-existing --dry-run --school-codes data/school_codes/2026-05-01_final.csv
-python3 jpnu_scraper.py --reconcile-existing --school-codes data/school_codes/2026-05-01_final.csv
+python3 jpu_scraper.py --reconcile-existing --dry-run --school-codes data/school_codes/2026-05-01_final.csv
+python3 jpu_scraper.py --reconcile-existing --school-codes data/school_codes/2026-05-01_final.csv
 ```
 
 文科省未掲載（正確にはリンク集の今回の抽出結果に含まれない）の8新設大学も、
@@ -117,9 +117,9 @@ v2の同梱マスターは既に移行済み。v1を手元で使用している�
 ID対応はv1の同じID空間を前提とし、コード・名前・掲載状態を検査して不一致なら停止します。
 
 ```sh
-python3 jpnu_scraper.py --reconcile-existing --apply-id-merges --dry-run \
+python3 jpu_scraper.py --reconcile-existing --apply-id-merges --dry-run \
   --school-codes data/school_codes/2026-05-01_final.csv
-python3 jpnu_scraper.py --reconcile-existing --apply-id-merges \
+python3 jpu_scraper.py --reconcile-existing --apply-id-merges \
   --school-codes data/school_codes/2026-05-01_final.csv
 ```
 
