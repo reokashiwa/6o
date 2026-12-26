@@ -1,0 +1,156 @@
+{
+  "baseline_date": null,
+  "baseline_only": false,
+  "changes": [
+    {
+      "event": "changed",
+      "fields": [
+        "institution_history"
+      ],
+      "id": "jpnu-000802",
+      "name": "九州芸術工科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "institution_history"
+      ],
+      "id": "jpnu-000803",
+      "name": "開志創造大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "institution_history"
+      ],
+      "id": "jpnu-000804",
+      "name": "京都光華大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "institution_history"
+      ],
+      "id": "jpnu-000805",
+      "name": "名古屋葵大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "institution_history"
+      ],
+      "id": "jpnu-000806",
+      "name": "園田学園大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "institution_history"
+      ],
+      "id": "jpnu-000807",
+      "name": "和泉大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "institution_history"
+      ],
+      "id": "jpnu-000808",
+      "name": "日本栄養大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "institution_history"
+      ],
+      "id": "jpnu-000809",
+      "name": "岡崎大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "institution_history"
+      ],
+      "id": "jpnu-000810",
+      "name": "大阪常磐会大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "institution_history"
+      ],
+      "id": "jpnu-000811",
+      "name": "日本赤十字東北看護大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "institution_history"
+      ],
+      "id": "jpnu-000812",
+      "name": "昭和医科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "institution_history"
+      ],
+      "id": "jpnu-000813",
+      "name": "ぐんま未来大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "institution_history"
+      ],
+      "id": "jpnu-000814",
+      "name": "清泉大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "institution_history"
+      ],
+      "id": "jpnu-000815",
+      "name": "神戸松蔭大学"
+    }
+  ],
+  "id_merges_applied": true,
+  "id_redirect_count": 13,
+  "issues": {
+    "confirmed_merged_institution": 1,
+    "listed_category_differs_from_school_code": 1,
+    "multiple_listing_categories": 2,
+    "no_mext_link": 10,
+    "school_code_name_corrected": 1,
+    "school_code_not_active": 1,
+    "school_code_unmatched": 1,
+    "shared_government_domain": 1
+  },
+  "listed": 816,
+  "observation_eligible": 815,
+  "observed_at": "2026-12-26T08:16:00.842267+09:00",
+  "page_counts": {
+    "national": 86,
+    "other/放送大学": 1,
+    "private/中国・四国地区": 45,
+    "private/九州・沖縄地区": 57,
+    "private/北海道・東北地区": 59,
+    "private/埼玉県・千葉県・神奈川県": 81,
+    "private/東京都": 132,
+    "private/東海・北陸地区": 82,
+    "private/甲信越地区": 25,
+    "private/茨城県・栃木県・群馬県": 25,
+    "private/近畿地区": 123,
+    "public": 102
+  },
+  "reconciled_existing": true,
+  "records": 826,
+  "school_codes": {
+    "main_not_marked_closed": 824,
+    "sha256": "fff4098e82eebc16caa334f66669b7b27cc5011bbdec5c7348f2e1dfb0bc64fb",
+    "source": "https://www.mext.go.jp/content/20261225-mxt_chousa01-000011635_6.csv",
+    "university_rows": 840
+  },
+  "sources": {}
+}

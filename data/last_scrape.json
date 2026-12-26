@@ -1,0 +1,139 @@
+{
+  "baseline_date": null,
+  "baseline_only": false,
+  "changes": [],
+  "eligible_mext": 814,
+  "eligible_supplemental": 8,
+  "id_merges_applied": false,
+  "id_redirect_count": 13,
+  "issues": {
+    "confirmed_merged_institution": 2,
+    "listed_category_differs_from_school_code": 1,
+    "multiple_listing_categories": 2,
+    "no_mext_link": 10,
+    "predecessor_operated_jointly": 2,
+    "school_code_name_corrected": 1,
+    "school_code_not_active": 1,
+    "school_code_unmatched": 1,
+    "shared_government_domain": 1,
+    "shared_parent_domain": 1,
+    "supplemental_website_used": 8
+  },
+  "listed": 816,
+  "observation_eligible": 822,
+  "observed_at": "2026-12-26T09:15:07.931024+09:00",
+  "page_counts": {
+    "national": 86,
+    "other/放送大学": 1,
+    "private/中国・四国地区": 45,
+    "private/九州・沖縄地区": 57,
+    "private/北海道・東北地区": 59,
+    "private/埼玉県・千葉県・神奈川県": 81,
+    "private/東京都": 132,
+    "private/東海・北陸地区": 82,
+    "private/甲信越地区": 25,
+    "private/茨城県・栃木県・群馬県": 25,
+    "private/近畿地区": 123,
+    "public": 102
+  },
+  "reconciled_existing": false,
+  "records": 826,
+  "school_codes": {
+    "main_not_marked_closed": 824,
+    "sha256": "fff4098e82eebc16caa334f66669b7b27cc5011bbdec5c7348f2e1dfb0bc64fb",
+    "source": "https://www.mext.go.jp/content/20261225-mxt_chousa01-000011635_6.csv",
+    "university_rows": 840
+  },
+  "sources": {
+    "https://www.mext.go.jp/b_menu/link/1294885.htm": {
+      "bytes": 9408,
+      "etag": "\"5717b0698961b2717d57c6239c3febb3\"",
+      "last_modified": "Sat, 12 Dec 2026 06:28:39 GMT",
+      "sha256": "5ba6497df748d1f5bca165fb73dbe8f4b6bb565ca05a30d1c79e675748e035c3"
+    },
+    "https://www.mext.go.jp/b_menu/link/1401746.htm": {
+      "bytes": 12670,
+      "etag": "\"871ae410e02a04a45475f5982289fef9\"",
+      "last_modified": "Wed, 09 Dec 2026 11:16:51 GMT",
+      "sha256": "6f947e02941f378230778b454d70c4f542bd18c1a7702b95744c9a4805a49077"
+    },
+    "https://www.mext.go.jp/b_menu/link/1401815.htm": {
+      "bytes": 7785,
+      "etag": "\"900fde981333aed4500aa937e96abe86\"",
+      "last_modified": "Wed, 09 Dec 2026 11:16:51 GMT",
+      "sha256": "d9321ae5612043ded78f1149fe574fa28b5e9af6679e0d270ebd03beb888949e"
+    },
+    "https://www.mext.go.jp/b_menu/link/1401818.htm": {
+      "bytes": 14769,
+      "etag": "\"101c74ecc8c978691a9bd526799e85a0\"",
+      "last_modified": "Wed, 09 Dec 2026 11:16:51 GMT",
+      "sha256": "fdb1e1fa591f5ec7344314d1cb6106ae8cc52b921a526d8b74b234b1277c6bce"
+    },
+    "https://www.mext.go.jp/b_menu/link/1401820.htm": {
+      "bytes": 21468,
+      "etag": "\"8fa4d4878d265f3e1f3279ffd4c79a21\"",
+      "last_modified": "Wed, 09 Dec 2026 11:16:51 GMT",
+      "sha256": "8d5d8474ffa08b326e2c9212dfbc1451ed262da1a28c76cff8db45b1d5c6f6a0"
+    },
+    "https://www.mext.go.jp/b_menu/link/1401823.htm": {
+      "bytes": 7621,
+      "etag": "\"2c38e5a50839a64bad364862808ecb97\"",
+      "last_modified": "Wed, 09 Dec 2026 11:16:51 GMT",
+      "sha256": "17608bdc0fde869bf5e64b3296bffa56be6444ad5e85e988cf68ed708e83f680"
+    },
+    "https://www.mext.go.jp/b_menu/link/1401825.htm": {
+      "bytes": 15060,
+      "etag": "\"b926cf790e5f9805fdec61beaf4a2a6b\"",
+      "last_modified": "Wed, 09 Dec 2026 11:16:51 GMT",
+      "sha256": "9ff21c00e465719a4fe5fcc05dd4c6d598a7ce04382444bb19cb670936b3350d"
+    },
+    "https://www.mext.go.jp/b_menu/link/1401935.htm": {
+      "bytes": 20492,
+      "etag": "\"e9f50a82e25178dae4646d01efc0e058\"",
+      "last_modified": "Wed, 09 Dec 2026 11:16:51 GMT",
+      "sha256": "f5b445287fafcf0e4648c8df7a5758e27c5960545c853e1dec06b56afd6abec5"
+    },
+    "https://www.mext.go.jp/b_menu/link/1401946.htm": {
+      "bytes": 10301,
+      "etag": "\"b510aa47a09c778282d745523da62ac9\"",
+      "last_modified": "Wed, 09 Dec 2026 11:16:51 GMT",
+      "sha256": "6d6c367ea040f946b3289b2987c80db397d3be7e36343bb245a590d777077900"
+    },
+    "https://www.mext.go.jp/b_menu/link/1401948.htm": {
+      "bytes": 12011,
+      "etag": "\"bfe8722c9de554fcc1ccaf925bbb4ea5\"",
+      "last_modified": "Wed, 09 Dec 2026 11:16:51 GMT",
+      "sha256": "73efc6b71df8698e79c8dd3941bd168913556ca15fda88ff6df7c047ad2dadff"
+    },
+    "https://www.mext.go.jp/b_menu/link/daigaku1.htm": {
+      "bytes": 19222,
+      "etag": "\"e1bff8ed821d208d851ed30d7510b11c\"",
+      "last_modified": "Wed, 09 Dec 2026 11:16:51 GMT",
+      "sha256": "edb756715c2059e202416c3404f3e9e15b0da3e9529f10a38f7439c1592259b6"
+    },
+    "https://www.mext.go.jp/b_menu/link/daigaku2.htm": {
+      "bytes": 18797,
+      "etag": "\"e1edd286f5e59d7fe1862ac45e930b4d\"",
+      "last_modified": "Wed, 09 Dec 2026 11:16:51 GMT",
+      "sha256": "a63b5db86376c98adad781fe807357f22f711a9ed67622bcc480f3b74690adfb"
+    },
+    "https://www.mext.go.jp/b_menu/link/daigaku4.htm": {
+      "bytes": 5599,
+      "etag": "\"e92bd44c176237b1978b06127f66dbf1\"",
+      "last_modified": "Wed, 09 Dec 2026 11:16:51 GMT",
+      "sha256": "95f4cd2e052194cd8bb1285636f78d49cce7723cf814ed632f63fce3f8a431a2"
+    },
+    "https://www.mext.go.jp/b_menu/toukei/mext_01087.html": {
+      "bytes": 23124,
+      "etag": "\"c1520eb3a073e3c3fa0ed12216892693\"",
+      "last_modified": "Fri, 25 Dec 2026 02:00:12 GMT",
+      "sha256": "45f79d8a43ade6948abc5efb5e2f8ad79c604ba520f796e085ad0d746e9c943c"
+    },
+    "https://www.mext.go.jp/content/20261225-mxt_chousa01-000011635_6.csv": {
+      "bytes": 146719,
+      "etag": "\"a3149e5039febd5f30cf1b30916147bc\"",
+      "last_modified": "Fri, 25 Dec 2026 02:00:12 GMT",
+      "sha256": "fff4098e82eebc16caa334f66669b7b27cc5011bbdec5c7348f2e1dfb0bc64fb"
+    }
+  }
+}

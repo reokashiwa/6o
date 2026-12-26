@@ -1,0 +1,375 @@
+{
+  "after_records": 826,
+  "before_records": 839,
+  "eligible": 815,
+  "id_redirects": {
+    "jpnu-000816": {
+      "reason": "確認済み大学名変更（2025年）: 日本赤十字秋田看護大学 → 日本赤十字東北看護大学",
+      "recorded_on": "2026-12-26",
+      "school_code": "F105310101119",
+      "source_name": "日本赤十字東北看護大学",
+      "target_id": "jpnu-000811"
+    },
+    "jpnu-000817": {
+      "reason": "確認済み大学名変更（2026年）: 桐生大学 → ぐんま未来大学",
+      "recorded_on": "2026-12-26",
+      "school_code": "F110310101773",
+      "source_name": "ぐんま未来大学",
+      "target_id": "jpnu-000813"
+    },
+    "jpnu-000818": {
+      "reason": "確認済み大学名変更（2026年）: 女子栄養大学 → 日本栄養大学",
+      "recorded_on": "2026-12-26",
+      "school_code": "F111310102183",
+      "source_name": "日本栄養大学",
+      "target_id": "jpnu-000808"
+    },
+    "jpnu-000821": {
+      "reason": "確認済み大学名変更（2025年）: 昭和大学 → 昭和医科大学",
+      "recorded_on": "2026-12-26",
+      "school_code": "F113310103073",
+      "source_name": "昭和医科大学",
+      "target_id": "jpnu-000812"
+    },
+    "jpnu-000824": {
+      "reason": "確認済み大学名変更（2026年）: 事業創造大学院大学 → 開志創造大学",
+      "recorded_on": "2026-12-26",
+      "school_code": "F115310105202",
+      "source_name": "開志創造?学",
+      "target_id": "jpnu-000803"
+    },
+    "jpnu-000825": {
+      "reason": "確認済み大学名変更（2025年）: 清泉女学院大学 → 清泉大学",
+      "recorded_on": "2026-12-26",
+      "school_code": "F120310105848",
+      "source_name": "清泉大学",
+      "target_id": "jpnu-000814"
+    },
+    "jpnu-000827": {
+      "reason": "確認済み大学名変更（2025年）: 名古屋女子大学 → 名古屋葵大学",
+      "recorded_on": "2026-12-26",
+      "school_code": "F123310106639",
+      "source_name": "名古屋葵大学",
+      "target_id": "jpnu-000805"
+    },
+    "jpnu-000828": {
+      "reason": "確認済み大学名変更（2026年）: 岡崎女子大学 → 岡崎大学",
+      "recorded_on": "2026-12-26",
+      "school_code": "F123310106906",
+      "source_name": "岡崎大学",
+      "target_id": "jpnu-000809"
+    },
+    "jpnu-000829": {
+      "reason": "確認済み大学名変更（2026年）: 京都光華女子大学 → 京都光華大学",
+      "recorded_on": "2026-12-26",
+      "school_code": "F126310107537",
+      "source_name": "京都光華大学",
+      "target_id": "jpnu-000804"
+    },
+    "jpnu-000832": {
+      "reason": "確認済み大学名変更（2025年）: 常磐会学園大学 → 大阪常磐会大学",
+      "recorded_on": "2026-12-26",
+      "school_code": "F127310108205",
+      "source_name": "大阪常磐会大学",
+      "target_id": "jpnu-000810"
+    },
+    "jpnu-000833": {
+      "reason": "確認済み大学名変更（2026年）: 大阪河﨑リハビリテーション大学 → 和泉大学",
+      "recorded_on": "2026-12-26",
+      "school_code": "F127310108321",
+      "source_name": "和泉大学",
+      "target_id": "jpnu-000807"
+    },
+    "jpnu-000835": {
+      "reason": "確認済み大学名変更（2025年）: 神戸松蔭女子学院大学 → 神戸松蔭大学",
+      "recorded_on": "2026-12-26",
+      "school_code": "F128310108767",
+      "source_name": "神戸松蔭大学",
+      "target_id": "jpnu-000815"
+    },
+    "jpnu-000836": {
+      "reason": "確認済み大学名変更（2025年）: 園田学園女子大学 → 園田学園大学",
+      "recorded_on": "2026-12-26",
+      "school_code": "F128310108874",
+      "source_name": "園田学園大学",
+      "target_id": "jpnu-000806"
+    }
+  },
+  "identity_changes": [
+    {
+      "event": "changed",
+      "fields": [
+        "institution_history",
+        "issues",
+        "observation_eligible"
+      ],
+      "id": "jpnu-000802",
+      "name": "九州芸術工科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "institution_history",
+        "issues",
+        "name",
+        "observation_eligible",
+        "school_code",
+        "school_code_history",
+        "school_code_record"
+      ],
+      "id": "jpnu-000803",
+      "name": "開志創造大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "institution_history",
+        "issues",
+        "name",
+        "observation_eligible",
+        "school_code",
+        "school_code_history",
+        "school_code_record"
+      ],
+      "id": "jpnu-000804",
+      "name": "京都光華大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "institution_history",
+        "issues",
+        "name",
+        "observation_eligible",
+        "school_code",
+        "school_code_history",
+        "school_code_record"
+      ],
+      "id": "jpnu-000805",
+      "name": "名古屋葵大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "institution_history",
+        "issues",
+        "name",
+        "observation_eligible",
+        "school_code",
+        "school_code_history",
+        "school_code_record"
+      ],
+      "id": "jpnu-000806",
+      "name": "園田学園大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "institution_history",
+        "issues",
+        "name",
+        "observation_eligible",
+        "school_code",
+        "school_code_history",
+        "school_code_record"
+      ],
+      "id": "jpnu-000807",
+      "name": "和泉大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "institution_history",
+        "issues",
+        "name",
+        "observation_eligible",
+        "school_code",
+        "school_code_history",
+        "school_code_record"
+      ],
+      "id": "jpnu-000808",
+      "name": "日本栄養大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "institution_history",
+        "issues",
+        "name",
+        "observation_eligible",
+        "school_code",
+        "school_code_history",
+        "school_code_record"
+      ],
+      "id": "jpnu-000809",
+      "name": "岡崎大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "institution_history",
+        "issues",
+        "name",
+        "observation_eligible",
+        "school_code",
+        "school_code_history",
+        "school_code_record"
+      ],
+      "id": "jpnu-000810",
+      "name": "大阪常磐会大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "institution_history",
+        "issues",
+        "name",
+        "observation_eligible",
+        "school_code",
+        "school_code_history",
+        "school_code_record"
+      ],
+      "id": "jpnu-000811",
+      "name": "日本赤十字東北看護大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "institution_history",
+        "issues",
+        "name",
+        "observation_eligible",
+        "school_code",
+        "school_code_history",
+        "school_code_record"
+      ],
+      "id": "jpnu-000812",
+      "name": "昭和医科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "institution_history",
+        "issues",
+        "name",
+        "observation_eligible",
+        "school_code",
+        "school_code_history",
+        "school_code_record"
+      ],
+      "id": "jpnu-000813",
+      "name": "ぐんま未来大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "institution_history",
+        "issues",
+        "name",
+        "observation_eligible",
+        "school_code",
+        "school_code_history",
+        "school_code_record"
+      ],
+      "id": "jpnu-000814",
+      "name": "清泉大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "institution_history",
+        "issues",
+        "name",
+        "observation_eligible",
+        "school_code",
+        "school_code_history",
+        "school_code_record"
+      ],
+      "id": "jpnu-000815",
+      "name": "神戸松蔭大学"
+    },
+    {
+      "event": "id_merged",
+      "id": "jpnu-000816",
+      "name": "日本赤十字東北看護大学",
+      "target_id": "jpnu-000811"
+    },
+    {
+      "event": "id_merged",
+      "id": "jpnu-000817",
+      "name": "ぐんま未来大学",
+      "target_id": "jpnu-000813"
+    },
+    {
+      "event": "id_merged",
+      "id": "jpnu-000818",
+      "name": "日本栄養大学",
+      "target_id": "jpnu-000808"
+    },
+    {
+      "event": "id_merged",
+      "id": "jpnu-000821",
+      "name": "昭和医科大学",
+      "target_id": "jpnu-000812"
+    },
+    {
+      "event": "id_merged",
+      "id": "jpnu-000824",
+      "name": "開志創造?学",
+      "target_id": "jpnu-000803"
+    },
+    {
+      "event": "id_merged",
+      "id": "jpnu-000825",
+      "name": "清泉大学",
+      "target_id": "jpnu-000814"
+    },
+    {
+      "event": "id_merged",
+      "id": "jpnu-000827",
+      "name": "名古屋葵大学",
+      "target_id": "jpnu-000805"
+    },
+    {
+      "event": "id_merged",
+      "id": "jpnu-000828",
+      "name": "岡崎大学",
+      "target_id": "jpnu-000809"
+    },
+    {
+      "event": "id_merged",
+      "id": "jpnu-000829",
+      "name": "京都光華大学",
+      "target_id": "jpnu-000804"
+    },
+    {
+      "event": "id_merged",
+      "id": "jpnu-000832",
+      "name": "大阪常磐会大学",
+      "target_id": "jpnu-000810"
+    },
+    {
+      "event": "id_merged",
+      "id": "jpnu-000833",
+      "name": "和泉大学",
+      "target_id": "jpnu-000807"
+    },
+    {
+      "event": "id_merged",
+      "id": "jpnu-000835",
+      "name": "神戸松蔭大学",
+      "target_id": "jpnu-000815"
+    },
+    {
+      "event": "id_merged",
+      "id": "jpnu-000836",
+      "name": "園田学園大学",
+      "target_id": "jpnu-000806"
+    }
+  ],
+  "kind": "identity_review",
+  "link_observation_date": "2026-12-26 (existing snapshot; no new HTTP crawl)",
+  "listed": 816,
+  "review_date": "2026-12-26",
+  "source": "user-provided verification"
+}

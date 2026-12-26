@@ -1,0 +1,17 @@
+﻿id,name,category,school_code,listed,observation_eligible,web_fqdn,web_source,issues
+jpnu-000077,東北公益文科大学,public,F106210000014,True,True,www.koeki-u.ac.jp,mext_link,listed_category_differs_from_school_code;multiple_listing_categories
+jpnu-000153,千葉県立保健医療大学,public,F112210102353,True,True,www.pref.chiba.lg.jp,mext_link,shared_government_domain
+jpnu-000154,放送大学,private,F112310102342,True,True,www.ouj.ac.jp,mext_link,multiple_listing_categories
+jpnu-000557,桃山学院教育大学,private,F127310107956,True,False,www.andrew-edu.ac.jp,mext_link,confirmed_merged_institution;school_code_not_active
+jpnu-000802,九州芸術工科大学,national,,True,False,www.kyushu-id.ac.jp,mext_link,confirmed_merged_institution;school_code_unmatched
+jpnu-000803,開志創造大学,private,F115310105202,True,True,www.jigyo.ac.jp,mext_link,school_code_name_corrected
+jpnu-000819,教育テック大学院大学,private,F111310112047,False,True,www.e-mbatech.ac.jp,official_website_supplement,no_mext_link;supplemental_website_used
+jpnu-000822,東京経営大学,private,F113310112027,False,True,tokyomanagement-u.ac.jp,official_website_supplement,no_mext_link;supplemental_website_used
+jpnu-000823,ＺＥＮ大学,private,F114310112053,False,True,zen.ac.jp,official_website_supplement,no_mext_link;supplemental_website_used
+jpnu-000826,コー・イノベーション大学,private,F121310106105,False,True,coiu.ac.jp,official_website_supplement,no_mext_link;supplemental_website_used
+jpnu-000830,大阪市立大学,public,F127210107878,False,False,,,no_mext_link;predecessor_operated_jointly
+jpnu-000831,大阪府立大学,public,F127210107887,False,False,,,no_mext_link;predecessor_operated_jointly
+jpnu-000834,大阪医療大学,private,F127310111969,False,True,www.osaka-iryou.ac.jp,official_website_supplement,no_mext_link;supplemental_website_used
+jpnu-000837,福岡国際音楽大学,private,F140310112065,False,True,fukuoka.takagigakuen.ac.jp,official_website_supplement,no_mext_link;shared_parent_domain;supplemental_website_used
+jpnu-000838,西日本看護医療大学,private,F140310112074,False,True,www.nnmc.ac.jp,official_website_supplement,no_mext_link;supplemental_website_used
+jpnu-000839,武雄アジア大学,private,F141310000019,False,True,www.ta-u.ac.jp,official_website_supplement,no_mext_link;supplemental_website_used

@@ -1,0 +1,156 @@
+{
+  "counts": {
+    "eligible": 822,
+    "eligible_mext": 814,
+    "eligible_supplemental": 8,
+    "master_records": 826,
+    "unique_eligible_fqdns": 815
+  },
+  "excluded": {
+    "jpnu-000557": {
+      "institution_history": {
+        "evidence_urls": [
+          "https://www.andrew.ac.jp/info/accredited.html",
+          "https://www.andrew.ac.jp/info/information_act/pdf/secchi/edu_secchi.pdf"
+        ],
+        "expected_school_code": "F127310107956",
+        "note": "2025年4月統合。学校コードCSV上も廃止区分。",
+        "status": "merged",
+        "successor_id": "jpnu-000555",
+        "successor_name": "桃山学院大学",
+        "year": 2025
+      },
+      "name": "桃山学院教育大学"
+    },
+    "jpnu-000802": {
+      "institution_history": {
+        "expected_name": "九州芸術工科大学",
+        "source": "user-provided verification (2026-12-26)",
+        "status": "merged",
+        "successor_id": "jpnu-000724",
+        "successor_name": "九州大学",
+        "year": 2003
+      },
+      "name": "九州芸術工科大学"
+    },
+    "jpnu-000830": {
+      "institution_history": {
+        "corporation_integration_year": 2019,
+        "evidence_urls": [
+          "https://www.omu.ac.jp/about/philosophy/director/",
+          "https://www.omu.ac.jp/info/news/entry-00261.html",
+          "https://www.omu.ac.jp/admissions/assets/attachmentfile/attachmentfile-file-5522.pdf"
+        ],
+        "expected_school_code": "F127210107878",
+        "note": "旧2大学は学生が在学する間存続し一体的に運営。独立したDNS観測対象としては重複計上しない。",
+        "status": "predecessor_operated_jointly",
+        "successor_id": "jpnu-000550",
+        "successor_name": "大阪公立大学",
+        "successor_opened_year": 2022
+      },
+      "name": "大阪市立大学"
+    },
+    "jpnu-000831": {
+      "institution_history": {
+        "corporation_integration_year": 2019,
+        "evidence_urls": [
+          "https://www.omu.ac.jp/about/philosophy/director/",
+          "https://www.omu.ac.jp/info/news/entry-00261.html",
+          "https://www.omu.ac.jp/admissions/assets/attachmentfile/attachmentfile-file-5522.pdf"
+        ],
+        "expected_school_code": "F127210107887",
+        "note": "旧2大学は学生が在学する間存続し一体的に運営。独立したDNS観測対象としては重複計上しない。",
+        "status": "predecessor_operated_jointly",
+        "successor_id": "jpnu-000550",
+        "successor_name": "大阪公立大学",
+        "successor_opened_year": 2022
+      },
+      "name": "大阪府立大学"
+    }
+  },
+  "kind": "supplemental_website_review",
+  "method": "reconciliation of saved MEXT snapshot, no new crawl; URLs reviewed against official sites",
+  "review_date": "2026-12-26",
+  "supplemental": {
+    "jpnu-000819": {
+      "confirmed_on": "2026-12-26",
+      "evidence_urls": [
+        "https://www.e-mbatech.ac.jp/",
+        "https://www.e-mbatech.ac.jp/about/"
+      ],
+      "expected_school_code": "F111310112047",
+      "source": "user-provided URL; verified against official university/operator site",
+      "url": "https://www.e-mbatech.ac.jp/"
+    },
+    "jpnu-000822": {
+      "confirmed_on": "2026-12-26",
+      "evidence_urls": [
+        "https://tokyomanagement-u.ac.jp/",
+        "https://www.o-hara.ac.jp/press/"
+      ],
+      "expected_school_code": "F113310112027",
+      "source": "user-provided URL; verified against official university/operator site",
+      "url": "https://tokyomanagement-u.ac.jp/"
+    },
+    "jpnu-000823": {
+      "confirmed_on": "2026-12-26",
+      "evidence_urls": [
+        "https://zen.ac.jp/",
+        "https://zen.ac.jp/corporate"
+      ],
+      "expected_school_code": "F114310112053",
+      "source": "user-provided URL; verified against official university/operator site",
+      "url": "https://zen.ac.jp/"
+    },
+    "jpnu-000826": {
+      "confirmed_on": "2026-12-26",
+      "evidence_urls": [
+        "https://coiu.ac.jp/",
+        "https://coiu.ac.jp/about/"
+      ],
+      "expected_school_code": "F121310106105",
+      "source": "user-provided URL; verified against official university/operator site",
+      "url": "https://coiu.ac.jp/"
+    },
+    "jpnu-000834": {
+      "confirmed_on": "2026-12-26",
+      "evidence_urls": [
+        "https://www.osaka-iryou.ac.jp/"
+      ],
+      "expected_school_code": "F127310111969",
+      "source": "user-provided URL; verified against official university/operator site",
+      "url": "https://www.osaka-iryou.ac.jp/"
+    },
+    "jpnu-000837": {
+      "confirmed_on": "2026-12-26",
+      "evidence_urls": [
+        "https://fukuoka.takagigakuen.ac.jp/",
+        "https://www.ihwgroup.jp/business/education/69/detail"
+      ],
+      "expected_school_code": "F140310112065",
+      "shared_parent_domain": true,
+      "source": "user-provided URL; verified against official university/operator site",
+      "url": "https://fukuoka.takagigakuen.ac.jp/"
+    },
+    "jpnu-000838": {
+      "confirmed_on": "2026-12-26",
+      "evidence_urls": [
+        "https://www.nnmc.ac.jp/",
+        "https://www.nnmc.ac.jp/about/overview/"
+      ],
+      "expected_school_code": "F140310112074",
+      "source": "user-provided URL; verified against official university/operator site",
+      "url": "https://www.nnmc.ac.jp/"
+    },
+    "jpnu-000839": {
+      "confirmed_on": "2026-12-26",
+      "evidence_urls": [
+        "https://www.ta-u.ac.jp/",
+        "https://www.ta-u.ac.jp/about/overview/"
+      ],
+      "expected_school_code": "F141310000019",
+      "source": "user-provided URL; verified against official university/operator site",
+      "url": "https://www.ta-u.ac.jp/"
+    }
+  }
+}

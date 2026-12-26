@@ -1,0 +1,25 @@
+{
+  "baseline_date": "2026-05-15",
+  "baseline_only": true,
+  "changes": [],
+  "issues": {
+    "listed_category_differs_from_school_code": 1,
+    "multiple_listing_categories": 1,
+    "safelinks_target_unknown": 1,
+    "school_code_not_active": 1,
+    "school_code_unmatched": 14,
+    "shared_government_domain": 1
+  },
+  "listed": 815,
+  "observed_at": "2026-12-26T07:41:43.799983+09:00",
+  "page_counts": {},
+  "records": 815,
+  "school_codes": {
+    "local_archive": "data/school_codes/2026-05-01_final.csv",
+    "main_not_marked_closed": 824,
+    "sha256": "fff4098e82eebc16caa334f66669b7b27cc5011bbdec5c7348f2e1dfb0bc64fb",
+    "source": "https://www.mext.go.jp/content/20261225-mxt_chousa01-000011635_6.csv",
+    "university_rows": 840
+  },
+  "sources": {}
+}

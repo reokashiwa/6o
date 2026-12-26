@@ -1,0 +1,6786 @@
+{
+  "baseline_date": null,
+  "baseline_only": false,
+  "changes": [
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000001",
+      "name": "北海道大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000002",
+      "name": "北海道教育大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000003",
+      "name": "室蘭工業大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000004",
+      "name": "小樽商科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000005",
+      "name": "帯広畜産大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000006",
+      "name": "北見工業大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000007",
+      "name": "旭川医科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000008",
+      "name": "札幌医科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000009",
+      "name": "公立はこだて未来大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000010",
+      "name": "釧路公立大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000011",
+      "name": "名寄市立大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000012",
+      "name": "札幌市立大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000013",
+      "name": "公立千歳科学技術大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000014",
+      "name": "旭川市立大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000015",
+      "name": "札幌大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000016",
+      "name": "札幌学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000017",
+      "name": "函館大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000018",
+      "name": "藤女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000019",
+      "name": "北星学園大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000020",
+      "name": "北海学園大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000021",
+      "name": "北海道科学大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000022",
+      "name": "酪農学園大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000023",
+      "name": "北海道医療大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000024",
+      "name": "北海商科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000025",
+      "name": "星槎道都大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000026",
+      "name": "北海道情報大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000027",
+      "name": "札幌国際大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000028",
+      "name": "北翔大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000029",
+      "name": "北洋大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000030",
+      "name": "日本赤十字北海道看護大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000031",
+      "name": "北海道文教大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000032",
+      "name": "天使大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000033",
+      "name": "育英館大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000034",
+      "name": "札幌大谷大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000035",
+      "name": "札幌保健医療大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000036",
+      "name": "日本医療大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000037",
+      "name": "北海道千歳リハビリテーション大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000038",
+      "name": "北海道武蔵女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000039",
+      "name": "弘前大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000040",
+      "name": "青森公立大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000041",
+      "name": "青森県立保健大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000042",
+      "name": "青森大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000043",
+      "name": "柴田学園大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "issues",
+        "mext",
+        "targets"
+      ],
+      "id": "jpnu-000044",
+      "name": "弘前学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000045",
+      "name": "八戸工業大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000046",
+      "name": "八戸学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000047",
+      "name": "青森中央学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000048",
+      "name": "弘前医療福祉大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000049",
+      "name": "岩手大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000050",
+      "name": "岩手県立大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000051",
+      "name": "岩手医科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000052",
+      "name": "富士大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000053",
+      "name": "盛岡大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000054",
+      "name": "岩手保健医療大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000055",
+      "name": "東北大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000056",
+      "name": "宮城教育大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000057",
+      "name": "宮城大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000058",
+      "name": "仙台大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000059",
+      "name": "東北学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000060",
+      "name": "東北工業大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000061",
+      "name": "東北福祉大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000062",
+      "name": "東北医科薬科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000063",
+      "name": "東北生活文化大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000064",
+      "name": "宮城学院女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000065",
+      "name": "石巻専修大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000066",
+      "name": "仙台白百合女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000067",
+      "name": "東北文化学園大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000068",
+      "name": "尚絅学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000069",
+      "name": "仙台青葉学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000070",
+      "name": "秋田大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000071",
+      "name": "秋田県立大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000072",
+      "name": "国際教養大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000073",
+      "name": "秋田公立美術大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000074",
+      "name": "ノースアジア大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000075",
+      "name": "秋田看護福祉大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000076",
+      "name": "山形大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000077",
+      "name": "東北公益文科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000078",
+      "name": "山形県立保健医療大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000079",
+      "name": "山形県立米沢栄養大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000080",
+      "name": "東北農林専門職大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000081",
+      "name": "東北芸術工科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000082",
+      "name": "東北文教大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000083",
+      "name": "電動モビリティシステム専門職大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000084",
+      "name": "福島大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000085",
+      "name": "福島県立医科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000086",
+      "name": "会津大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000087",
+      "name": "郡山女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000088",
+      "name": "奥羽大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000089",
+      "name": "医療創生大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000090",
+      "name": "東日本国際大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000091",
+      "name": "福島学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000092",
+      "name": "茨城大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000093",
+      "name": "筑波大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000094",
+      "name": "筑波技術大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000095",
+      "name": "茨城県立医療大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000096",
+      "name": "茨城キリスト教大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000097",
+      "name": "流通経済大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000098",
+      "name": "常磐大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000099",
+      "name": "つくば国際大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000100",
+      "name": "日本国際学園大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000101",
+      "name": "日本ウェルネススポーツ大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000102",
+      "name": "アール医療専門職大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000103",
+      "name": "宇都宮大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000104",
+      "name": "足利大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000105",
+      "name": "白鴎大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000106",
+      "name": "作新学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000107",
+      "name": "国際医療福祉大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000108",
+      "name": "宇都宮共和大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000109",
+      "name": "文星芸術大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000110",
+      "name": "自治医科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000111",
+      "name": "獨協医科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000112",
+      "name": "群馬大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000113",
+      "name": "高崎経済大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000114",
+      "name": "前橋工科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000115",
+      "name": "群馬県立女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000116",
+      "name": "群馬県立県民健康科学大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000117",
+      "name": "育英大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000118",
+      "name": "群馬パース大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000119",
+      "name": "群馬医療福祉大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000120",
+      "name": "高崎健康福祉大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000121",
+      "name": "高崎商科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000122",
+      "name": "上武大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000123",
+      "name": "関東学園大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000124",
+      "name": "共愛学園前橋国際大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000125",
+      "name": "東京福祉大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000126",
+      "name": "埼玉大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000127",
+      "name": "埼玉県立大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000128",
+      "name": "日本医療科学大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000129",
+      "name": "日本薬科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000130",
+      "name": "武蔵野学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000131",
+      "name": "浦和大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000132",
+      "name": "ものつくり大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000133",
+      "name": "共栄大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000134",
+      "name": "埼玉学園大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000135",
+      "name": "尚美学園大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000136",
+      "name": "人間総合科学大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000137",
+      "name": "西武文理大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000138",
+      "name": "十文字学園女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000139",
+      "name": "平成国際大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000140",
+      "name": "城西大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000141",
+      "name": "東邦音楽大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000142",
+      "name": "獨協大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000143",
+      "name": "日本工業大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000144",
+      "name": "明海大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000145",
+      "name": "埼玉医科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000146",
+      "name": "埼玉工業大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000147",
+      "name": "駿河台大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000148",
+      "name": "聖学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000149",
+      "name": "東都大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000150",
+      "name": "日本保健医療大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000151",
+      "name": "文教大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000152",
+      "name": "千葉大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000153",
+      "name": "千葉県立保健医療大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "issues",
+        "mext"
+      ],
+      "id": "jpnu-000154",
+      "name": "放送大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000155",
+      "name": "千葉科学大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000156",
+      "name": "愛国学園大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000157",
+      "name": "開智国際大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000158",
+      "name": "清和大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000159",
+      "name": "城西国際大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000160",
+      "name": "淑徳大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000161",
+      "name": "敬愛大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000162",
+      "name": "千葉工業大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000163",
+      "name": "千葉商科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000164",
+      "name": "中央学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000165",
+      "name": "麗澤大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000166",
+      "name": "和洋女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000167",
+      "name": "国際武道大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000168",
+      "name": "神田外語大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000169",
+      "name": "千葉経済大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000170",
+      "name": "秀明大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000171",
+      "name": "川村学園女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000172",
+      "name": "東京情報大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000173",
+      "name": "東京基督教大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000174",
+      "name": "聖徳大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000175",
+      "name": "江戸川大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000176",
+      "name": "ＳＢＣ東京医療大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000177",
+      "name": "植草学園大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000178",
+      "name": "三育学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000179",
+      "name": "亀田医療大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000180",
+      "name": "東京大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000181",
+      "name": "東京外国語大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000182",
+      "name": "東京芸術大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000183",
+      "name": "お茶の水女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000184",
+      "name": "東京学芸大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000185",
+      "name": "東京農工大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000186",
+      "name": "電気通信大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000187",
+      "name": "一橋大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000188",
+      "name": "政策研究大学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000189",
+      "name": "東京海洋大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000190",
+      "name": "東京科学大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000191",
+      "name": "東京都立大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000192",
+      "name": "東京都立産業技術大学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000193",
+      "name": "跡見学園女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000194",
+      "name": "文京学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000195",
+      "name": "目白大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000196",
+      "name": "東京成徳大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000197",
+      "name": "東洋学園大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000198",
+      "name": "帝京平成大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000199",
+      "name": "青山学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000200",
+      "name": "大妻女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000201",
+      "name": "学習院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000202",
+      "name": "北里大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000203",
+      "name": "共立女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000204",
+      "name": "慶應義塾大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000205",
+      "name": "工学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000206",
+      "name": "国士舘大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000207",
+      "name": "駒澤大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000208",
+      "name": "実践女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000209",
+      "name": "芝浦工業大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000210",
+      "name": "順天堂大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000211",
+      "name": "上智大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000212",
+      "name": "昭和女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000213",
+      "name": "昭和薬科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000214",
+      "name": "女子美術大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000215",
+      "name": "杉野服飾大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000216",
+      "name": "成城大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000217",
+      "name": "聖心女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000218",
+      "name": "清泉女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000219",
+      "name": "聖路加国際大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000220",
+      "name": "専修大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000221",
+      "name": "大正大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000222",
+      "name": "大東文化大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000223",
+      "name": "高千穂大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000224",
+      "name": "拓殖大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000225",
+      "name": "多摩美術大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000226",
+      "name": "中央大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000227",
+      "name": "東海大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000228",
+      "name": "東京医科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000229",
+      "name": "東京家政大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000230",
+      "name": "東京家政学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext",
+        "targets"
+      ],
+      "id": "jpnu-000231",
+      "name": "東京歯科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000232",
+      "name": "東京慈恵会医科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000233",
+      "name": "東京女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000234",
+      "name": "東京女子医科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000235",
+      "name": "東京電機大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000236",
+      "name": "東京農業大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000237",
+      "name": "東京薬科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000238",
+      "name": "東京理科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000239",
+      "name": "東邦大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000240",
+      "name": "東洋大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000241",
+      "name": "東京音楽大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000242",
+      "name": "二松学舎大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000243",
+      "name": "日本大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000244",
+      "name": "日本医科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000245",
+      "name": "日本歯科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000246",
+      "name": "日本社会事業大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000247",
+      "name": "日本女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000248",
+      "name": "日本女子体育大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000249",
+      "name": "日本体育大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000250",
+      "name": "ルーテル学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000251",
+      "name": "文化学園大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000252",
+      "name": "法政大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000253",
+      "name": "星薬科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000254",
+      "name": "武蔵大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000255",
+      "name": "東京都市大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000256",
+      "name": "武蔵野音楽大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000257",
+      "name": "明治大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000258",
+      "name": "明治学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000259",
+      "name": "明治薬科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000260",
+      "name": "立教大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000261",
+      "name": "立正大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000262",
+      "name": "早稲田大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000263",
+      "name": "国際仏教学大学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000264",
+      "name": "学習院女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000265",
+      "name": "東京国際工科専門職大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000266",
+      "name": "東京保健医療専門職大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000267",
+      "name": "情報経営イノベーション専門職大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000268",
+      "name": "大学院大学至善館"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000269",
+      "name": "東京通信大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000270",
+      "name": "国際ファッション専門職大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000271",
+      "name": "駒沢女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000272",
+      "name": "亜細亜大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000273",
+      "name": "桜美林大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000274",
+      "name": "国立音楽大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000275",
+      "name": "国際基督教大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000276",
+      "name": "白百合女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000277",
+      "name": "成蹊大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000278",
+      "name": "玉川大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000279",
+      "name": "津田塾大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000280",
+      "name": "帝京大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000281",
+      "name": "東京経済大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000282",
+      "name": "東京女子体育大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000283",
+      "name": "東京神学大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000284",
+      "name": "東京造形大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000285",
+      "name": "桐朋学園大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000286",
+      "name": "日本獣医生命科学大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000287",
+      "name": "武蔵野大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000288",
+      "name": "武蔵野美術大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000289",
+      "name": "明星大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000290",
+      "name": "和光大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000291",
+      "name": "杏林大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000292",
+      "name": "創価大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000293",
+      "name": "日本文化大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000294",
+      "name": "東京工科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000295",
+      "name": "日本赤十字看護大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000296",
+      "name": "恵泉女学園大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000297",
+      "name": "多摩大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000298",
+      "name": "東京純心大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000299",
+      "name": "嘉悦大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000300",
+      "name": "東京富士大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000301",
+      "name": "ＬＥＣ東京リーガルマインド大学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000302",
+      "name": "デジタルハリウッド大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000303",
+      "name": "白梅学園大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000304",
+      "name": "東京医療保健大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000305",
+      "name": "東京聖栄大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000306",
+      "name": "ビジネス・ブレークスルー大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000307",
+      "name": "グロービス経営大学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000308",
+      "name": "文化ファッション大学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000309",
+      "name": "大原大学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000310",
+      "name": "東京未来大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000311",
+      "name": "ハリウッド大学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000312",
+      "name": "ＳＢＩ大学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000313",
+      "name": "こども教育宝仙大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000314",
+      "name": "東京有明医療大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000315",
+      "name": "東京工芸大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000316",
+      "name": "産業能率大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000317",
+      "name": "ヤマザキ動物看護大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000318",
+      "name": "東京医療学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000319",
+      "name": "事業構想大学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000320",
+      "name": "社会構想大学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000321",
+      "name": "帝京科学大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000322",
+      "name": "東京情報デザイン専門職大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000323",
+      "name": "東京国際大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000324",
+      "name": "横浜国立大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000325",
+      "name": "総合研究大学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000326",
+      "name": "横浜市立大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000327",
+      "name": "神奈川県立保健福祉大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000328",
+      "name": "川崎市立看護大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000329",
+      "name": "星槎大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000330",
+      "name": "神奈川大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000331",
+      "name": "関東学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000332",
+      "name": "鶴見大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000333",
+      "name": "フェリス女学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000334",
+      "name": "横浜商科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000335",
+      "name": "八洲学園大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000336",
+      "name": "情報セキュリティ大学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000337",
+      "name": "横浜薬科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000338",
+      "name": "麻布大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000339",
+      "name": "神奈川歯科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000340",
+      "name": "鎌倉女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000341",
+      "name": "湘南工科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000342",
+      "name": "相模女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000343",
+      "name": "洗足学園音楽大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000344",
+      "name": "聖マリアンナ医科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000345",
+      "name": "神奈川工科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000346",
+      "name": "昭和音楽大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000347",
+      "name": "桐蔭横浜大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000348",
+      "name": "東洋英和女学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000349",
+      "name": "松蔭大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000350",
+      "name": "田園調布学園大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000351",
+      "name": "横浜美術大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000352",
+      "name": "日本映画大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000353",
+      "name": "横浜創英大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000354",
+      "name": "湘南医療大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000355",
+      "name": "湘南鎌倉医療大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000356",
+      "name": "ビューティ＆ウェルネス専門職大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000357",
+      "name": "グローバルＢｉｚ専門職大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000358",
+      "name": "新潟大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000359",
+      "name": "長岡技術科学大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000360",
+      "name": "上越教育大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000361",
+      "name": "新潟県立看護大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000362",
+      "name": "新潟県立大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000363",
+      "name": "長岡造形大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000364",
+      "name": "三条市立大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000365",
+      "name": "長岡大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000366",
+      "name": "新潟医療福祉大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000367",
+      "name": "新潟青陵大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000368",
+      "name": "新潟工科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000369",
+      "name": "新潟経営大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000370",
+      "name": "新潟国際情報大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000371",
+      "name": "敬和学園大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000372",
+      "name": "新潟薬科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000373",
+      "name": "国際大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000374",
+      "name": "新潟産業大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000375",
+      "name": "新潟リハビリテーション大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000376",
+      "name": "新潟食料農業大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000377",
+      "name": "開志専門職大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000378",
+      "name": "長岡崇徳大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000379",
+      "name": "富山大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000380",
+      "name": "富山県立大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000381",
+      "name": "高岡法科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000382",
+      "name": "富山国際大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000383",
+      "name": "桐朋学園大学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000384",
+      "name": "金沢大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000385",
+      "name": "北陸先端科学技術大学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000386",
+      "name": "公立小松大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000387",
+      "name": "石川県立大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000388",
+      "name": "金沢美術工芸大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000389",
+      "name": "石川県立看護大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000390",
+      "name": "金沢星稜大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000391",
+      "name": "金沢工業大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000392",
+      "name": "金沢医科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000393",
+      "name": "北陸大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000394",
+      "name": "金沢学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000395",
+      "name": "金城大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000396",
+      "name": "北陸学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000397",
+      "name": "かなざわ食マネジメント専門職大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000398",
+      "name": "福井大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000399",
+      "name": "福井県立大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000400",
+      "name": "敦賀市立看護大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000401",
+      "name": "福井工業大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000402",
+      "name": "仁愛大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000403",
+      "name": "福井医療大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000404",
+      "name": "山梨大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000405",
+      "name": "都留文科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000406",
+      "name": "山梨県立大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000407",
+      "name": "山梨学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000408",
+      "name": "身延山大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000409",
+      "name": "山梨英和大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000410",
+      "name": "健康科学大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000411",
+      "name": "信州大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000412",
+      "name": "公立諏訪東京理科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000413",
+      "name": "長野県立大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000414",
+      "name": "長野県看護大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000415",
+      "name": "長野大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000416",
+      "name": "松本歯科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000417",
+      "name": "松本大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000418",
+      "name": "佐久大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000419",
+      "name": "長野保健医療大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000420",
+      "name": "松本看護大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000421",
+      "name": "岐阜大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000422",
+      "name": "岐阜薬科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000423",
+      "name": "岐阜県立看護大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000424",
+      "name": "情報科学芸術大学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000425",
+      "name": "中京学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000426",
+      "name": "岐阜協立大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000427",
+      "name": "岐阜女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000428",
+      "name": "朝日大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000429",
+      "name": "岐阜聖徳学園大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000430",
+      "name": "東海学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000431",
+      "name": "中部学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000432",
+      "name": "岐阜医療科学大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000433",
+      "name": "岐阜保健大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000434",
+      "name": "静岡大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000435",
+      "name": "浜松医科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000436",
+      "name": "静岡県立農林環境専門職大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000437",
+      "name": "静岡県立大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000438",
+      "name": "静岡文化芸術大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000439",
+      "name": "静岡社会健康医学大学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000440",
+      "name": "光産業創成大学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000441",
+      "name": "静岡福祉大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000442",
+      "name": "浜松学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000443",
+      "name": "静岡英和学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000444",
+      "name": "常葉大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000445",
+      "name": "静岡理工科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000446",
+      "name": "聖隷クリストファー大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000447",
+      "name": "静岡産業大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000448",
+      "name": "名古屋大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000449",
+      "name": "名古屋工業大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000450",
+      "name": "愛知教育大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000451",
+      "name": "豊橋技術科学大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000452",
+      "name": "名古屋市立大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000453",
+      "name": "愛知県立芸術大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000454",
+      "name": "愛知県立大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000455",
+      "name": "愛知工科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000456",
+      "name": "名古屋産業大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000457",
+      "name": "人間環境大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000458",
+      "name": "名古屋文理大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000459",
+      "name": "愛知みずほ大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000460",
+      "name": "愛知学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000461",
+      "name": "愛知工業大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000462",
+      "name": "金城学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000463",
+      "name": "椙山女学園大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000464",
+      "name": "大同大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000465",
+      "name": "中京大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000466",
+      "name": "同朋大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000467",
+      "name": "名古屋学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000468",
+      "name": "名古屋商科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000469",
+      "name": "南山大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000470",
+      "name": "日本福祉大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000471",
+      "name": "名城大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000472",
+      "name": "名古屋音楽大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000473",
+      "name": "豊田工業大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000474",
+      "name": "名古屋外国語大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000475",
+      "name": "名古屋造形大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000476",
+      "name": "愛知産業大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000477",
+      "name": "東海学園大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000478",
+      "name": "豊橋創造大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000479",
+      "name": "愛知東邦大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000480",
+      "name": "星城大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000481",
+      "name": "愛知文教大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000482",
+      "name": "桜花学園大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000483",
+      "name": "愛知大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000484",
+      "name": "愛知学泉大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000485",
+      "name": "至学館大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000486",
+      "name": "中部大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000487",
+      "name": "藤田医科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000488",
+      "name": "名古屋芸術大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000489",
+      "name": "愛知医科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000490",
+      "name": "愛知淑徳大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000491",
+      "name": "名古屋経済大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000492",
+      "name": "名古屋学芸大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000493",
+      "name": "日本赤十字豊田看護大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000494",
+      "name": "修文大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000495",
+      "name": "一宮研伸大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000496",
+      "name": "名古屋柳城女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000497",
+      "name": "名古屋国際工科専門職大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000498",
+      "name": "愛知医療学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000499",
+      "name": "三重大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000500",
+      "name": "三重県立看護大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000501",
+      "name": "四日市大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000502",
+      "name": "皇學館大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000503",
+      "name": "鈴鹿医療科学大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000504",
+      "name": "鈴鹿大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000505",
+      "name": "四日市看護医療大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000506",
+      "name": "滋賀大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000507",
+      "name": "滋賀医科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000508",
+      "name": "滋賀県立大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000509",
+      "name": "成安造形大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000510",
+      "name": "聖泉大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000511",
+      "name": "長浜バイオ大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000512",
+      "name": "びわこ成蹊スポーツ大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000513",
+      "name": "びわこ学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000514",
+      "name": "びわこリハビリテーション専門職大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000515",
+      "name": "京都大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000516",
+      "name": "京都教育大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000517",
+      "name": "京都工芸繊維大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000518",
+      "name": "京都市立芸術大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000519",
+      "name": "京都府立大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000520",
+      "name": "京都府立医科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000521",
+      "name": "福知山公立大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000522",
+      "name": "平安女学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000523",
+      "name": "大谷大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000524",
+      "name": "京都外国語大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000525",
+      "name": "京都産業大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000526",
+      "name": "京都女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000527",
+      "name": "京都薬科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000528",
+      "name": "種智院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000529",
+      "name": "京都橘大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000530",
+      "name": "同志社大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000531",
+      "name": "同志社女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000532",
+      "name": "京都ノートルダム女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000533",
+      "name": "花園大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000534",
+      "name": "佛教大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000535",
+      "name": "立命館大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000536",
+      "name": "龍谷大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000537",
+      "name": "京都先端科学大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000538",
+      "name": "京都精華大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000539",
+      "name": "明治国際医療大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000540",
+      "name": "京都芸術大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000541",
+      "name": "京都文教大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000542",
+      "name": "嵯峨美術大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000543",
+      "name": "京都情報大学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000544",
+      "name": "京都医療科学大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000545",
+      "name": "京都華頂大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000546",
+      "name": "京都美術工芸大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000547",
+      "name": "京都看護大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000548",
+      "name": "大阪大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000549",
+      "name": "大阪教育大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000550",
+      "name": "大阪公立大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000551",
+      "name": "大阪経済大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000552",
+      "name": "大阪工業大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000553",
+      "name": "大阪歯科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000554",
+      "name": "相愛大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000555",
+      "name": "桃山学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000556",
+      "name": "摂南大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000557",
+      "name": "桃山学院教育大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000558",
+      "name": "大阪医科薬科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000559",
+      "name": "大阪音楽大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000560",
+      "name": "大阪学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000561",
+      "name": "大阪芸術大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000562",
+      "name": "大阪産業大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000563",
+      "name": "大阪樟蔭女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000564",
+      "name": "大阪商業大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000565",
+      "name": "大阪体育大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000566",
+      "name": "大阪電気通信大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000567",
+      "name": "大阪大谷大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000568",
+      "name": "追手門学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000569",
+      "name": "関西大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000570",
+      "name": "関西医科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000571",
+      "name": "関西外国語大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000572",
+      "name": "近畿大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000573",
+      "name": "四天王寺大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000574",
+      "name": "帝塚山学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000575",
+      "name": "梅花女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000576",
+      "name": "阪南大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000577",
+      "name": "大阪経済法科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000578",
+      "name": "大阪国際大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000579",
+      "name": "関西福祉科学大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000580",
+      "name": "太成学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000581",
+      "name": "大阪観光大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000582",
+      "name": "大阪人間科学大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000583",
+      "name": "羽衣国際大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000584",
+      "name": "大阪成蹊大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000585",
+      "name": "関西医療大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000586",
+      "name": "千里金蘭大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000587",
+      "name": "東大阪大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000588",
+      "name": "大阪女学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000589",
+      "name": "藍野大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000590",
+      "name": "大阪青山大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000591",
+      "name": "四條畷学園大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000592",
+      "name": "大阪総合保育大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000593",
+      "name": "森ノ宮医療大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000594",
+      "name": "大阪保健医療大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000595",
+      "name": "大阪物療大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000596",
+      "name": "滋慶医療科学大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000597",
+      "name": "大阪行岡医療大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000598",
+      "name": "大和大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000599",
+      "name": "宝塚大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000600",
+      "name": "大阪国際工科専門職大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000601",
+      "name": "大阪信愛学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000602",
+      "name": "神戸大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000603",
+      "name": "兵庫教育大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000604",
+      "name": "神戸市外国語大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000605",
+      "name": "神戸市看護大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000606",
+      "name": "兵庫県立大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000607",
+      "name": "芸術文化観光専門職大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000608",
+      "name": "甲南大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000609",
+      "name": "甲南女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000610",
+      "name": "神戸海星女子学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000611",
+      "name": "神戸学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000612",
+      "name": "神戸女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000613",
+      "name": "神戸薬科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000614",
+      "name": "神戸親和大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000615",
+      "name": "神戸国際大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000616",
+      "name": "兵庫大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000617",
+      "name": "神戸常盤大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000618",
+      "name": "宝塚医療大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000619",
+      "name": "芦屋大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000620",
+      "name": "大手前大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000621",
+      "name": "関西学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000622",
+      "name": "甲子園大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000623",
+      "name": "神戸女学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000624",
+      "name": "武庫川女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000625",
+      "name": "兵庫医科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000626",
+      "name": "姫路獨協大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000627",
+      "name": "流通科学大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000628",
+      "name": "神戸芸術工科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000629",
+      "name": "関西福祉大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000630",
+      "name": "関西国際大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000631",
+      "name": "神戸医療未来大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000632",
+      "name": "神戸情報大学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000633",
+      "name": "関西看護医療大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000634",
+      "name": "姫路大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000635",
+      "name": "奈良教育大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000636",
+      "name": "奈良女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000637",
+      "name": "奈良先端科学技術大学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000638",
+      "name": "奈良県立医科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000639",
+      "name": "奈良県立大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000640",
+      "name": "帝塚山大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000641",
+      "name": "天理大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000642",
+      "name": "奈良大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000643",
+      "name": "奈良学園大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000644",
+      "name": "畿央大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000645",
+      "name": "和歌山大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000646",
+      "name": "和歌山県立医科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000647",
+      "name": "高野山大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000648",
+      "name": "和歌山信愛大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000649",
+      "name": "和歌山リハビリテーション専門職大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000650",
+      "name": "鳥取大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000651",
+      "name": "公立鳥取環境大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000652",
+      "name": "鳥取看護大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000653",
+      "name": "島根大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000654",
+      "name": "島根県立大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000655",
+      "name": "岡山大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000656",
+      "name": "岡山県立大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000657",
+      "name": "新見公立大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000658",
+      "name": "吉備国際大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000659",
+      "name": "岡山商科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000660",
+      "name": "岡山理科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000661",
+      "name": "くらしき作陽大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000662",
+      "name": "ノートルダム清心女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000663",
+      "name": "川崎医科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000664",
+      "name": "就実大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000665",
+      "name": "川崎医療福祉大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000666",
+      "name": "山陽学園大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000667",
+      "name": "倉敷芸術科学大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000668",
+      "name": "岡山学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000669",
+      "name": "中国学園大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000670",
+      "name": "環太平洋大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000671",
+      "name": "岡山医療専門職大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000672",
+      "name": "美作大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000673",
+      "name": "広島大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000674",
+      "name": "県立広島大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000675",
+      "name": "尾道市立大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000676",
+      "name": "広島市立大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000677",
+      "name": "福山市立大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000678",
+      "name": "叡啓大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000679",
+      "name": "エリザベト音楽大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000680",
+      "name": "広島経済大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000681",
+      "name": "広島工業大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000682",
+      "name": "広島修道大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000683",
+      "name": "広島女学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000684",
+      "name": "広島文教大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000685",
+      "name": "安田女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000686",
+      "name": "福山大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000687",
+      "name": "比治山大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000688",
+      "name": "福山平成大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000689",
+      "name": "広島文化学園大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000690",
+      "name": "広島国際大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000691",
+      "name": "日本赤十字広島看護大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000692",
+      "name": "広島都市学園大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000693",
+      "name": "山口大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000694",
+      "name": "下関市立大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000695",
+      "name": "山口県立大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000696",
+      "name": "山陽小野田市立山口東京理科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000697",
+      "name": "周南公立大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000698",
+      "name": "梅光学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000699",
+      "name": "東亜大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000700",
+      "name": "至誠館大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000701",
+      "name": "宇部フロンティア大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000702",
+      "name": "山口学芸大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000703",
+      "name": "徳島大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000704",
+      "name": "鳴門教育大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000705",
+      "name": "四国大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000706",
+      "name": "徳島文理大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000707",
+      "name": "香川大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000708",
+      "name": "香川県立保健医療大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000709",
+      "name": "四国学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000710",
+      "name": "高松大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000711",
+      "name": "愛媛大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000712",
+      "name": "愛媛県立医療技術大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000713",
+      "name": "松山大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000714",
+      "name": "聖カタリナ大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000715",
+      "name": "松山東雲女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000716",
+      "name": "高知大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000717",
+      "name": "高知県立大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000718",
+      "name": "高知工科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000719",
+      "name": "高知リハビリテーション専門職大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000720",
+      "name": "高知学園大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000721",
+      "name": "高知健康科学大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000722",
+      "name": "九州工業大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000723",
+      "name": "福岡教育大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000724",
+      "name": "九州大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000725",
+      "name": "北九州市立大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000726",
+      "name": "九州歯科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000727",
+      "name": "福岡女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000728",
+      "name": "福岡県立大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000729",
+      "name": "九州共立大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000730",
+      "name": "九州女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000731",
+      "name": "九州国際大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000732",
+      "name": "福岡歯科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000733",
+      "name": "九州産業大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000734",
+      "name": "久留米大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000735",
+      "name": "西南学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000736",
+      "name": "第一薬科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000737",
+      "name": "中村学園大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000738",
+      "name": "西日本工業大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000739",
+      "name": "福岡大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000740",
+      "name": "福岡工業大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000741",
+      "name": "日本経済大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000742",
+      "name": "久留米工業大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000743",
+      "name": "産業医科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000744",
+      "name": "筑紫女学園大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000745",
+      "name": "福岡女学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000746",
+      "name": "西南女学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000747",
+      "name": "九州情報大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000748",
+      "name": "九州栄養福祉大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000749",
+      "name": "日本赤十字九州国際看護大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000750",
+      "name": "聖マリア学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000751",
+      "name": "サイバー大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000752",
+      "name": "福岡女学院看護大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000753",
+      "name": "純真学園大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000754",
+      "name": "福岡看護大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000755",
+      "name": "福岡国際医療福祉大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000756",
+      "name": "令和健康科学大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000757",
+      "name": "佐賀大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000758",
+      "name": "西九州大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000759",
+      "name": "長崎大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000760",
+      "name": "長崎県立大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000761",
+      "name": "長崎総合科学大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000762",
+      "name": "活水女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000763",
+      "name": "長崎純心大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000764",
+      "name": "長崎国際大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000765",
+      "name": "長崎外国語大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000766",
+      "name": "鎮西学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000767",
+      "name": "熊本大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000768",
+      "name": "熊本県立大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000769",
+      "name": "崇城大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000770",
+      "name": "熊本学園大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000771",
+      "name": "尚絅大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000772",
+      "name": "九州ルーテル学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000773",
+      "name": "九州看護福祉大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000774",
+      "name": "平成音楽大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000775",
+      "name": "熊本保健科学大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000776",
+      "name": "大分大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000777",
+      "name": "大分県立看護科学大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000778",
+      "name": "日本文理大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000779",
+      "name": "別府大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000780",
+      "name": "立命館アジア太平洋大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000781",
+      "name": "宮崎大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000782",
+      "name": "宮崎公立大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000783",
+      "name": "宮崎県立看護大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000784",
+      "name": "南九州大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000785",
+      "name": "宮崎産業経営大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000786",
+      "name": "宮崎国際大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000787",
+      "name": "九州医療科学大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000788",
+      "name": "鹿児島大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000789",
+      "name": "鹿屋体育大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000790",
+      "name": "鹿児島国際大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000791",
+      "name": "第一工科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000792",
+      "name": "志學館大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000793",
+      "name": "鹿児島純心大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000794",
+      "name": "琉球大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000795",
+      "name": "名桜大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000796",
+      "name": "沖縄県立芸術大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000797",
+      "name": "沖縄県立看護大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000798",
+      "name": "沖縄科学技術大学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000799",
+      "name": "沖縄国際大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000800",
+      "name": "沖縄大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000801",
+      "name": "沖縄キリスト教学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000802",
+      "name": "九州芸術工科大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000803",
+      "name": "事業創造大学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000804",
+      "name": "京都光華女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000805",
+      "name": "名古屋女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000806",
+      "name": "園田学園女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000807",
+      "name": "大阪河﨑リハビリテーション大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000808",
+      "name": "女子栄養大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000809",
+      "name": "岡崎女子大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000810",
+      "name": "常磐会学園大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000811",
+      "name": "日本赤十字秋田看護大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000812",
+      "name": "昭和大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000813",
+      "name": "桐生大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000814",
+      "name": "清泉女学院大学"
+    },
+    {
+      "event": "changed",
+      "fields": [
+        "mext"
+      ],
+      "id": "jpnu-000815",
+      "name": "神戸松蔭女子学院大学"
+    },
+    {
+      "event": "added",
+      "id": "jpnu-000816",
+      "listed": false,
+      "name": "日本赤十字東北看護大学"
+    },
+    {
+      "event": "added",
+      "id": "jpnu-000817",
+      "listed": false,
+      "name": "ぐんま未来大学"
+    },
+    {
+      "event": "added",
+      "id": "jpnu-000818",
+      "listed": false,
+      "name": "日本栄養大学"
+    },
+    {
+      "event": "added",
+      "id": "jpnu-000819",
+      "listed": false,
+      "name": "教育テック大学院大学"
+    },
+    {
+      "event": "added",
+      "id": "jpnu-000820",
+      "listed": true,
+      "name": "國學院大學"
+    },
+    {
+      "event": "added",
+      "id": "jpnu-000821",
+      "listed": false,
+      "name": "昭和医科大学"
+    },
+    {
+      "event": "added",
+      "id": "jpnu-000822",
+      "listed": false,
+      "name": "東京経営大学"
+    },
+    {
+      "event": "added",
+      "id": "jpnu-000823",
+      "listed": false,
+      "name": "ＺＥＮ大学"
+    },
+    {
+      "event": "added",
+      "id": "jpnu-000824",
+      "listed": false,
+      "name": "開志創造?学"
+    },
+    {
+      "event": "added",
+      "id": "jpnu-000825",
+      "listed": false,
+      "name": "清泉大学"
+    },
+    {
+      "event": "added",
+      "id": "jpnu-000826",
+      "listed": false,
+      "name": "コー・イノベーション大学"
+    },
+    {
+      "event": "added",
+      "id": "jpnu-000827",
+      "listed": false,
+      "name": "名古屋葵大学"
+    },
+    {
+      "event": "added",
+      "id": "jpnu-000828",
+      "listed": false,
+      "name": "岡崎大学"
+    },
+    {
+      "event": "added",
+      "id": "jpnu-000829",
+      "listed": false,
+      "name": "京都光華大学"
+    },
+    {
+      "event": "added",
+      "id": "jpnu-000830",
+      "listed": false,
+      "name": "大阪市立大学"
+    },
+    {
+      "event": "added",
+      "id": "jpnu-000831",
+      "listed": false,
+      "name": "大阪府立大学"
+    },
+    {
+      "event": "added",
+      "id": "jpnu-000832",
+      "listed": false,
+      "name": "大阪常磐会大学"
+    },
+    {
+      "event": "added",
+      "id": "jpnu-000833",
+      "listed": false,
+      "name": "和泉大学"
+    },
+    {
+      "event": "added",
+      "id": "jpnu-000834",
+      "listed": false,
+      "name": "大阪医療大学"
+    },
+    {
+      "event": "added",
+      "id": "jpnu-000835",
+      "listed": false,
+      "name": "神戸松蔭大学"
+    },
+    {
+      "event": "added",
+      "id": "jpnu-000836",
+      "listed": false,
+      "name": "園田学園大学"
+    },
+    {
+      "event": "added",
+      "id": "jpnu-000837",
+      "listed": false,
+      "name": "福岡国際音楽大学"
+    },
+    {
+      "event": "added",
+      "id": "jpnu-000838",
+      "listed": false,
+      "name": "西日本看護医療大学"
+    },
+    {
+      "event": "added",
+      "id": "jpnu-000839",
+      "listed": false,
+      "name": "武雄アジア大学"
+    }
+  ],
+  "issues": {
+    "listed_category_differs_from_school_code": 1,
+    "multiple_listing_categories": 2,
+    "no_mext_link": 23,
+    "school_code_not_active": 1,
+    "school_code_unmatched": 14,
+    "shared_government_domain": 1
+  },
+  "listed": 816,
+  "observed_at": "2026-12-26T07:41:44.008815+09:00",
+  "page_counts": {
+    "national": 86,
+    "other/放送大学": 1,
+    "private/中国・四国地区": 45,
+    "private/九州・沖縄地区": 57,
+    "private/北海道・東北地区": 59,
+    "private/埼玉県・千葉県・神奈川県": 81,
+    "private/東京都": 132,
+    "private/東海・北陸地区": 82,
+    "private/甲信越地区": 25,
+    "private/茨城県・栃木県・群馬県": 25,
+    "private/近畿地区": 123,
+    "public": 102
+  },
+  "records": 839,
+  "school_codes": {
+    "local_archive": "data/school_codes/2026-05-01_final.csv",
+    "main_not_marked_closed": 824,
+    "sha256": "fff4098e82eebc16caa334f66669b7b27cc5011bbdec5c7348f2e1dfb0bc64fb",
+    "source": "https://www.mext.go.jp/content/20261225-mxt_chousa01-000011635_6.csv",
+    "university_rows": 840
+  },
+  "sources": {
+    "https://www.mext.go.jp/b_menu/link/1294885.htm": {
+      "bytes": 9408,
+      "etag": "\"5717b0698961b2717d57c6239c3febb3\"",
+      "last_modified": "Sat, 12 Dec 2026 06:28:39 GMT",
+      "sha256": "5ba6497df748d1f5bca165fb73dbe8f4b6bb565ca05a30d1c79e675748e035c3"
+    },
+    "https://www.mext.go.jp/b_menu/link/1401746.htm": {
+      "bytes": 12670,
+      "etag": "\"871ae410e02a04a45475f5982289fef9\"",
+      "last_modified": "Wed, 09 Dec 2026 11:16:51 GMT",
+      "sha256": "6f947e02941f378230778b454d70c4f542bd18c1a7702b95744c9a4805a49077"
+    },
+    "https://www.mext.go.jp/b_menu/link/1401815.htm": {
+      "bytes": 7785,
+      "etag": "\"900fde981333aed4500aa937e96abe86\"",
+      "last_modified": "Wed, 09 Dec 2026 11:16:51 GMT",
+      "sha256": "d9321ae5612043ded78f1149fe574fa28b5e9af6679e0d270ebd03beb888949e"
+    },
+    "https://www.mext.go.jp/b_menu/link/1401818.htm": {
+      "bytes": 14769,
+      "etag": "\"101c74ecc8c978691a9bd526799e85a0\"",
+      "last_modified": "Wed, 09 Dec 2026 11:16:51 GMT",
+      "sha256": "fdb1e1fa591f5ec7344314d1cb6106ae8cc52b921a526d8b74b234b1277c6bce"
+    },
+    "https://www.mext.go.jp/b_menu/link/1401820.htm": {
+      "bytes": 21468,
+      "etag": "\"8fa4d4878d265f3e1f3279ffd4c79a21\"",
+      "last_modified": "Wed, 09 Dec 2026 11:16:51 GMT",
+      "sha256": "8d5d8474ffa08b326e2c9212dfbc1451ed262da1a28c76cff8db45b1d5c6f6a0"
+    },
+    "https://www.mext.go.jp/b_menu/link/1401823.htm": {
+      "bytes": 7621,
+      "etag": "\"2c38e5a50839a64bad364862808ecb97\"",
+      "last_modified": "Wed, 09 Dec 2026 11:16:51 GMT",
+      "sha256": "17608bdc0fde869bf5e64b3296bffa56be6444ad5e85e988cf68ed708e83f680"
+    },
+    "https://www.mext.go.jp/b_menu/link/1401825.htm": {
+      "bytes": 15060,
+      "etag": "\"b926cf790e5f9805fdec61beaf4a2a6b\"",
+      "last_modified": "Wed, 09 Dec 2026 11:16:51 GMT",
+      "sha256": "9ff21c00e465719a4fe5fcc05dd4c6d598a7ce04382444bb19cb670936b3350d"
+    },
+    "https://www.mext.go.jp/b_menu/link/1401935.htm": {
+      "bytes": 20492,
+      "etag": "\"e9f50a82e25178dae4646d01efc0e058\"",
+      "last_modified": "Wed, 09 Dec 2026 11:16:51 GMT",
+      "sha256": "f5b445287fafcf0e4648c8df7a5758e27c5960545c853e1dec06b56afd6abec5"
+    },
+    "https://www.mext.go.jp/b_menu/link/1401946.htm": {
+      "bytes": 10301,
+      "etag": "\"b510aa47a09c778282d745523da62ac9\"",
+      "last_modified": "Wed, 09 Dec 2026 11:16:51 GMT",
+      "sha256": "6d6c367ea040f946b3289b2987c80db397d3be7e36343bb245a590d777077900"
+    },
+    "https://www.mext.go.jp/b_menu/link/1401948.htm": {
+      "bytes": 12011,
+      "etag": "\"bfe8722c9de554fcc1ccaf925bbb4ea5\"",
+      "last_modified": "Wed, 09 Dec 2026 11:16:51 GMT",
+      "sha256": "73efc6b71df8698e79c8dd3941bd168913556ca15fda88ff6df7c047ad2dadff"
+    },
+    "https://www.mext.go.jp/b_menu/link/daigaku1.htm": {
+      "bytes": 19222,
+      "etag": "\"e1bff8ed821d208d851ed30d7510b11c\"",
+      "last_modified": "Wed, 09 Dec 2026 11:16:51 GMT",
+      "sha256": "edb756715c2059e202416c3404f3e9e15b0da3e9529f10a38f7439c1592259b6"
+    },
+    "https://www.mext.go.jp/b_menu/link/daigaku2.htm": {
+      "bytes": 18797,
+      "etag": "\"e1edd286f5e59d7fe1862ac45e930b4d\"",
+      "last_modified": "Wed, 09 Dec 2026 11:16:51 GMT",
+      "sha256": "a63b5db86376c98adad781fe807357f22f711a9ed67622bcc480f3b74690adfb"
+    },
+    "https://www.mext.go.jp/b_menu/link/daigaku4.htm": {
+      "bytes": 5599,
+      "etag": "\"e92bd44c176237b1978b06127f66dbf1\"",
+      "last_modified": "Wed, 09 Dec 2026 11:16:51 GMT",
+      "sha256": "95f4cd2e052194cd8bb1285636f78d49cce7723cf814ed632f63fce3f8a431a2"
+    }
+  }
+}
