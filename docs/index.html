@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101e2c">
+  <meta name="description" content="6O — 日本の大学のWeb、NS、MXにおけるIPv6アドレス広告を日次観測する公開データベース">
+  <title>6O — IPv6 Observatory</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">本文へ</a>
+<header class="top">
+  <div class="head-inner">
+    <a class="brand" href="#overview" aria-label="6O ホーム"><span class="mark">6<span>O</span></span><span class="brand-text">IPv6 Observatory<span>DNS measurements in Japan</span></span></a>
+    <nav aria-label="主要ナビゲーション">
+      <a href="#overview">概況</a><a href="#history">推移</a><a href="#updates">更新情報</a><a href="#universities">大学別</a><a href="#method">観測方法</a>
+    </nav>
+    <a class="repo" id="repo-link" href="https://github.com/reokashiwa/6o">GitHub <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main id="main" class="layout">
+  <div id="load-state" class="load-state" role="status">観測データを読み込んでいます…</div>
+  <div id="dashboard" hidden>
+    <section id="overview" aria-labelledby="page-title">
+      <div class="intro">
+        <div>
+          <p class="eyebrow"><span class="signal"></span> JAPAN · DNS OBSERVATORY</p>
+          <h1 id="page-title">日本の大学の<br class="mobile-only">IPv6観測</h1>
+          <p class="lead">Web・権威DNS・メールサーバのIPv6アドレス広告を、毎日のDNS観測から可視化します。</p>
+        </div>
+        <div class="date-block"><span class="muted">最新観測（JST）</span><strong id="observation-date">—</strong><span id="observation-time" class="mono">—</span></div>
+      </div>
+      <div class="quality-line" id="quality-line"></div>
+      <div class="metrics" id="metrics"></div>
+      <p class="note">対応率は判定可能な対象（present + absent）に占めるpresentの割合。IPv6による実通信の到達性を示すものではありません。</p>
+      <div class="overview-grid">
+        <article class="panel">
+          <div class="panel-heading"><div><h2>設置区分別</h2><p>Web · NS · MX の観測値</p></div><span class="small-label">IPv6広告率</span></div>
+          <div id="categories" class="category-table"></div>
+        </article>
+        <article class="panel">
+          <div class="panel-heading"><div><h2>IPv6対応先の名前空間</h2><p>NS / MX · presentの大学のみ</p></div></div>
+          <div id="scope"></div>
+          <p class="note">同一ドメインかどうかで分類しています。運用主体や外部委託の有無を断定するものではありません。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="history" class="section" aria-labelledby="history-heading">
+      <div class="section-head"><div><h2 id="history-heading">観測の推移</h2><p>同一の観測プロファイルによる日別IPv6広告率</p></div><div class="control-row"><label>設置区分 <select id="history-category"><option value="overall">全体</option><option value="national">国立</option><option value="public">公立</option><option value="private">私立</option></select></label><label>期間 <select id="history-range"><option value="30">30日</option><option value="90" selected>90日</option><option value="all">全期間</option></select></label></div></div>
+      <article class="panel trend-panel">
+        <div class="chart-legend"><span><i class="dot web"></i>Web</span><span><i class="dot ns"></i>NS</span><span><i class="dot mx"></i>MX</span><span id="history-count" class="muted"></span></div>
+        <div class="chart-wrap"><canvas id="trend-chart" aria-label="IPv6広告率の時系列グラフ" role="img"></canvas></div>
+        <div id="trend-note" class="note"></div>
+        <details class="history-details"><summary>日別データ表</summary><div class="table-scroll"><table><thead><tr><th>観測日</th><th>Web</th><th>NS</th><th>MX</th><th>対象</th></tr></thead><tbody id="trend-table"></tbody></table></div></details>
+      </article>
+    </section>
+
+    <section id="updates" class="section" aria-labelledby="updates-heading">
+      <div class="section-head"><div><h2 id="updates-heading">更新情報</h2><p>前回観測との差分。観測失敗とレコード変化を区別します。</p></div><label>観測日 <select id="updates-date"></select></label></div>
+      <article class="panel changes-panel">
+        <div id="changes-meta" class="changes-meta"></div>
+        <div id="event-metrics" class="event-metrics"></div>
+        <div class="filter-bar">
+          <div class="tabs" role="group" aria-label="イベント分類" id="event-tabs">
+            <button type="button" data-filter="notable" aria-pressed="true">主な変化</button><button type="button" data-filter="all" aria-pressed="false">すべて</button><button type="button" data-filter="address" aria-pressed="false">アドレス</button><button type="button" data-filter="observation" aria-pressed="false">観測品質</button>
+          </div>
+          <label class="search-label"><span class="visually-hidden">イベント検索</span><input id="event-search" type="search" placeholder="大学名・イベント・ドメイン"></label>
+        </div>
+        <div id="event-list" aria-live="polite"></div>
+        <div id="event-pagination" class="pagination"></div>
+      </article>
+    </section>
+
+    <section id="domains" class="section" aria-labelledby="domains-heading">
+      <div class="section-head"><div><h2 id="domains-heading">観測された外部ドメイン</h2><p>ターゲット、CNAME先、canonical nameから集計した大学数</p></div><div class="tabs" role="group" aria-label="サービス" id="domain-tabs"><button data-service="web" type="button" aria-pressed="false">Web</button><button data-service="ns" type="button" aria-pressed="true">NS</button><button data-service="mx" type="button" aria-pressed="false">MX</button></div></div>
+      <article class="panel">
+        <div id="domains-table"></div>
+        <p class="note">各ドメインの大学数は重複し得ます。「IPv6広告あり」は、そのドメインの名前が観測されたターゲットにAAAAが確認された大学数です。</p>
+      </article>
+    </section>
+
+    <section id="universities" class="section" aria-labelledby="universities-heading">
+      <div class="section-head"><div><h2 id="universities-heading">大学別の観測結果</h2><p>大学名を選択すると、FQDN・アドレス・NS/MXターゲットを確認できます。</p></div><button type="button" id="download-csv" class="secondary">一覧CSVを取得</button></div>
+      <article class="panel universities-panel">
+        <div class="university-filters">
+          <label class="univ-search"><span>大学・ドメイン</span><input type="search" id="university-search" placeholder="大学名、永続ID、FQDNなど"></label>
+          <label>設置区分<select id="university-category"><option value="all">すべて</option><option value="national">国立</option><option value="public">公立</option><option value="private">私立</option></select></label>
+          <label>サービス<select id="university-service"><option value="any">いずれか</option><option value="web">Web</option><option value="ns">NS</option><option value="mx">MX</option></select></label>
+          <label>IPv6判定<select id="university-status"><option value="all">すべて</option><option value="present">あり</option><option value="absent">なし</option><option value="unknown">判定不能</option><option value="not_applicable">対象外</option><option value="not_configured">未設定</option></select></label>
+        </div>
+        <div class="table-meta"><span id="university-count"></span><span class="status-legend"><span><i class="status-dot present"></i>あり</span><span><i class="status-dot absent"></i>なし</span><span><i class="status-dot unknown"></i>判定不能</span></span></div>
+        <div class="table-scroll"><table class="university-table"><thead><tr><th>大学 / Web FQDN</th><th>設置</th><th>Web</th><th>NS</th><th>MX</th></tr></thead><tbody id="university-table"></tbody></table></div>
+        <div id="university-pagination" class="pagination"></div>
+      </article>
+    </section>
+
+    <section class="section method" id="method" aria-labelledby="method-heading">
+      <div class="section-head"><div><h2 id="method-heading">観測方法とデータ</h2></div></div>
+      <article class="panel method-grid">
+        <div><h3>何を測っているか</h3><p>公式WebサイトのAAAA、組織ドメインのNS・MXと各ターゲットのA・AAAAを再帰DNSで観測します。明示MXが存在しない場合のimplicit MXも区別します。</p><h3>判定の定義</h3><dl class="definitions"><dt>present</dt><dd>IPv6アドレスの広告あり（NS/MXは少なくとも1ターゲット）</dd><dt>absent</dt><dd>IPv6アドレスの不在を確認（NODATA/NXDOMAIN等）</dd><dt>unknown</dt><dd>タイムアウト等で判定不能</dd><dt>not_applicable</dt><dd>対象外（Null MX等）</dd><dt>not_configured</dt><dd>観測先未指定</dd></dl></div>
+        <div><h3>比較上の注意</h3><p>DNS応答は観測地点・負荷分散・CDN・キャッシュの影響を受けます。観測された差分は権威DNSの設定変更やIPv6到達性を直接証明しません。名前空間の一致も運用主体を表すものではありません。</p><h3>再現性</h3><p>永続IDで大学を識別し、文部科学省の大学情報を観測対象の基礎としています。原データと計測履歴はGitリポジトリに保存しています。</p><dl class="meta-list"><dt>観測終了</dt><dd id="method-date">—</dd><dt>スナップショットSHA-256</dt><dd id="method-hash" class="mono hash">—</dd></dl><a id="method-repo" href="https://github.com/reokashiwa/6o">ソースコードと観測データ ↗</a></div>
+      </article>
+    </section>
+  </div>
+</main>
+<footer><div><span class="footer-brand">6O</span><span>IPv6 Observatory</span><a href="#overview">ページ先頭 ↑</a></div></footer>
+<noscript><p class="layout">このダッシュボードにはJavaScriptが必要です。</p></noscript>
+</body>
+</html>

@@ -1,0 +1,36 @@
+{
+  "current": {
+    "commit": null,
+    "entities": 822,
+    "finished_at": "2026-12-26T10:54:16.298253+09:00",
+    "report_verified": true,
+    "snapshot_sha256": "6ebc17ab3ec7838c7e6dc21aa4b9aadbe70b5d8f9fbe89ae19f6a6bc248458c6",
+    "started_at": "2026-12-26T10:39:56.971051+09:00",
+    "tag": "6o-main"
+  },
+  "diff_version": "1.0.0",
+  "events": [],
+  "previous": {
+    "commit": "18950bcd91fe9e7e3fddca3e09536ae328bf159aa6e975daca5aa53b74d35324",
+    "entities": 822,
+    "finished_at": "2026-12-26T10:54:16.298253+09:00",
+    "report_verified": true,
+    "snapshot_sha256": "6ebc17ab3ec7838c7e6dc21aa4b9aadbe70b5d8f9fbe89ae19f6a6bc248458c6",
+    "started_at": "2026-12-26T10:39:56.971051+09:00",
+    "tag": "6o-main"
+  },
+  "schema_version": 1,
+  "summary": {
+    "added_entities": 0,
+    "by_category": {},
+    "by_group": {},
+    "by_service": {},
+    "by_type": {},
+    "changed_entities": 0,
+    "common_entities": 822,
+    "entities_by_type": {},
+    "events": 0,
+    "removed_entities": 0
+  },
+  "warnings": []
+}
