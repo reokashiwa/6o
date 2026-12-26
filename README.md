@@ -1,18 +1,55 @@
 # IPv6 Observatory　(6o)
 
-当初は日本の大学のIPv6対応状況を定点で定期的に観測し続けようという目的でしたが、大学に限ったものではないし、IPv6対応状況だけではないなということに気付いたので「公開DNS定点観測に基づく観測」というものにしました。Python 3.10 以上、標準ライブラリのみで動作します。macOS/Linux の環境を想定しております。
+当初は日本の大学のIPv6対応状況を定点で定期的に観測し続けようという目的でしたが、大学に限ったものではないし、IPv6対応状況だけではないなということに気付いたので「公開DNS定点観測に基づく観測」というものにしました。
 
-## すぐ動かす
+## 動作環境
+
+- macOS / Linux
+- Python 3.12以降（Python 3.14で動作確認済み）
+- SHA-256形式のリポジトリに対応したGit
+
+## インストール
+
+```sh
+git clone https://github.com/reokashiwa/6o.git
+cd 6o
+
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements-dns-scanner.txt
+```
+
+## 大学マスターの更新
+
+文部科学省のリンク集および学校コードを取得し、観測対象となる大学の情報を更新します。更新内容を事前に確認するには --dry-run オプションを指定します。
+
+```sh
+.venv/bin/python jpnu_scraper.py --all --dry-run
+```
+
+更新内容に問題がなければ、以下を実行します。
+
+```sh
+.venv/bin/python jpnu_scraper.py --all
+```
+
+## DNS観測の実行
+
+いきなり全ての大学に対する検証を行うのはこわいという方は、たとえば最初の3大学のみを対象として動作確認を行いましょう。
+
+```sh
+.venv/bin/python dns_scanner.py \
+    -i data/universities.json --limit 3 --dry-run
+```
+
+すべての対象大学を観測する場合は以下を実行します。
+
+```sh
+.venv/bin/python dns_scanner.py \
+    -i data/universities.json --tag "6o-main"
+```
 
 文部科学省のWebサイトの [文部科学省の紹介 > 関係機関リンク集 > 教育](https://www.mext.go.jp/b_menu/link/1294885.htm) に掲載されている国立大学法人、公立大学、私立大学等の名称と公式WebサイトのURLを、2026年5月15日に取得した結果を起点としています。各組織に本プロジェクト固有の永続的な組織IDを付番した上で、同年12月26日に取得したリンク集および文部科学省が公開する[学校コード](https://www.mext.go.jp/b_menu/toukei/mext_01087.html)の令和8年5月1日時点（確定版）との照合を行いました。自動照合で解消できなかった25件については個別に調査し、名称変更13件、統合・一体運営に関する4件の情報を反映するとともに、新設大学8校の公式WebサイトのURLを補完しました。組織の名称変更や統廃合の履歴を追跡可能とするため、観測対象から外れた組織の情報も保持しています。2026年12月26日時点では、826件の組織情報のうち822件を観測対象としており、公式WebサイトのURLから抽出したFQDNは重複を除いて815種類です。大学情報は月次での更新を予定しており、DNSの観測結果は毎日更新します。
 
-```sh
-cd jpnu-scraper
-python3 jpnu_scraper.py --all --dry-run
-python3 jpnu_scraper.py --all
-```
-
-既定の入出力は、実行ディレクトリからの相対パスです。
 
 - `data/universities.json`: 永続IDをキーとする大学マスター
 - `data/overrides.json`: 手動補正・確認済みの同一性
