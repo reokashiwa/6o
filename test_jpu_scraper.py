@@ -5,7 +5,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-import jpnu_scraper as j
+import jpu_scraper as j
 
 def school(code="F101110100010", name="例示大学", category="national", active=True, successor=None):
     return {"code": code, "name": name, "category": category, "prefecture": "01(北海道)",
